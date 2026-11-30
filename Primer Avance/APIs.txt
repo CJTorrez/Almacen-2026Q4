@@ -1,0 +1,22 @@
+API's identificadas
+
+GET     /api/productos          Lista de productos.
+GET     /api/productos/:id      Consultar producto por su ID.
+POST    /api/productos          Registrar producto.
+PUT     /api/productos/:id      Actualizar los datos de un producto.
+DELETE  /api/productos/:id      Eliminar producto/ marcar como inactivo.
+
+GET     /api/categorias         Lista de categorías.
+POST    /api/categorias         Registrar una categoría.
+
+GET     /api/proveedores        Lista de proveedores.
+POST    /api/proveedores        Registrar proveedor.
+
+GET     /api/usuarios           Lista de operadores.
+POST    /api/usuarios           Registrar operador.
+
+GET     /api/movimientos        Llamar el historial.
+POST    /api/movimientos        Registrar entrada/salida de inventario.
+
+GET     /api/stock              Consultar el stock.
+GET     /api/stock/bajo_minimo  Lista de productos por debajo de su mínimo.
